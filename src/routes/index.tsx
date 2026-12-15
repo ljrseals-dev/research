@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Activity, AppWindow, AudioLines, Blocks, BrainCircuit, ChevronDown,
-  Cpu, FileText, Gamepad2, HardDrive, Home, Monitor, Settings,
+  Cpu, FileText, Folder, Gamepad2, HardDrive, Home, Monitor, Pause, Play, Power, Settings,
   ShieldCheck, Sparkles, Terminal, X,
 } from "lucide-react";
 
@@ -24,6 +24,7 @@ function Desktop() {
   const [active, setActive] = useState<AppId>("overview");
   const [assistantOpen, setAssistantOpen] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [workspacePaused, setWorkspacePaused] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [query, setQuery] = useState("");
   const current = navigation.find((item) => item.id === active) ?? navigation[0];
@@ -33,7 +34,7 @@ function Desktop() {
     <main className="desktop-shell">
       <header className="menubar">
         <div className="menu-left">
-          <button className="brand-mark" aria-label="Open system menu" onClick={() => setMenuOpen(!menuOpen)}><span className="brand-glyph">C</span></button>
+          <button className="brand-mark" aria-label="Open system menu" onClick={() => setMenuOpen(!menuOpen)}><span className="brand-glyph">N</span></button>
           <button className="menu-brand" onClick={() => setActive("overview")}>PureDarwin</button>
           <span className="menu-divider" />
           <span className="menu-current">{current.label}</span>
@@ -45,14 +46,14 @@ function Desktop() {
           <span className="platform-chip"><span className="status-dot" /> Concept mode</span>
           <span className="menu-clock">Mon · 10:24 AM</span>
         </div>
-        {menuOpen && <div className="system-menu"><button onClick={() => { setAboutOpen(true); setMenuOpen(false); }}>About this environment</button><button onClick={() => { setActive("system"); setMenuOpen(false); }}>System monitor</button><button onClick={() => setMenuOpen(false)}>Close menu</button></div>}
+        {menuOpen && <div className="system-menu" aria-label="NORTHSTAR Control Center"><div className="control-center-heading"><strong>NORTHSTAR Control Center</strong><span>Preview · native provider unavailable</span></div><div className="control-center-status"><span className="status-dot"/><span><strong>PureDarwin target</strong><small>Darwin 25.5 · host status not connected</small></span></div><button className="control-action" onClick={() => setWorkspacePaused(!workspacePaused)}>{workspacePaused ? <Play size={15}/> : <Pause size={15}/>}<span>{workspacePaused ? "Resume workspace preview" : "Pause workspace preview"}</span><small>{workspacePaused ? "Preview paused" : "Local UI state only"}</small></button><div className="control-center-divider"/><span className="control-center-label">SESSION POWER</span><button className="control-action unavailable" disabled title="Unavailable in browser preview"><Power size={15}/><span>Shut down</span><small>Native session adapter required</small></button><button className="control-action unavailable" disabled title="Unavailable in browser preview"><Power size={15}/><span>Restart</span><small>Native session adapter required</small></button><button className="control-center-about" onClick={() => { setAboutOpen(true); setMenuOpen(false); }}>About NORTHSTAR</button></div>}
       </header>
 
       <div className="desktop-body">
         <aside className="sidebar">
           <div className="identity">
             <div className="identity-symbol">C</div>
-            <div><strong>Crispy Eureka</strong><span>Workspace layer</span></div>
+            <div><strong>NORTHSTAR Desktop</strong><span>Workspace layer</span></div>
           </div>
           <div className="sidebar-label">WORKSPACE</div>
           <nav aria-label="Desktop navigation">
@@ -70,7 +71,7 @@ function Desktop() {
         <section className="workspace">
           <div className="wallpaper-orbit orbit-one" /><div className="wallpaper-orbit orbit-two" />
           <div className="workspace-heading">
-            <div><span className="eyebrow">PUREDARWIN × CRISPY EUREKA</span><h1>{active === "overview" ? "A clearer space to create." : current.label}</h1><p>{active === "overview" ? "A desktop experience designed above the Darwin foundation." : current.description}</p></div>
+            <div><span className="eyebrow">PUREDARWIN × NORTHSTAR DESKTOP</span><h1>{active === "overview" ? "A clearer space to create." : current.label}</h1><p>{active === "overview" ? "A desktop experience designed above the Darwin foundation." : current.description}</p></div>
             <button className="quiet-button" onClick={() => setAboutOpen(true)}>System details <ChevronDown size={14} /></button>
           </div>
 
@@ -89,18 +90,18 @@ function Desktop() {
           </div>}
 
           {active !== "overview" && <article className="content-panel">
-            <div className="panel-heading"><div><span className="eyebrow">CRISPY EUREKA WORKSPACE</span><h2><Icon size={22}/> {current.label}</h2><p>{current.description}</p></div><span className="sim-badge">Preview module</span></div>
+            <div className="panel-heading"><div><span className="eyebrow">NORTHSTAR DESKTOP WORKSPACE</span><h2><Icon size={22}/> {current.label}</h2><p>{current.description}</p></div><span className="sim-badge">Preview module</span></div>
             {active === "applications" && <div className="app-list">{navigation.slice(1).map((item) => { const ItemIcon = item.icon; return <button key={item.id} className="app-row" onClick={() => setActive(item.id)}><span className="app-icon"><ItemIcon size={20}/></span><span><strong>{item.label}</strong><small>{item.description}</small></span><span className="app-arrow">Open →</span></button>; })}</div>}
-            {active === "development" && <div className="terminal-card"><div className="terminal-top"><span/><span/><span/> <small>research — shell concept</small></div><p><b>crispy@darwin</b> ~ % system-profile</p><p className="terminal-output">Platform target: PureDarwin / Darwin 25.5<br/>Desktop layer: Crispy Eureka<br/>Runtime state: simulated — no host calls<br/>Next: validate display server, graphics, audio, and package interfaces</p><p><b>crispy@darwin</b> ~ % <i>_</i></p></div>}
+            {active === "development" && <div className="terminal-card"><div className="terminal-top"><span/><span/><span/> <small>research — shell concept</small></div><p><b>northstar@darwin</b> ~ % system-profile</p><p className="terminal-output">Platform target: PureDarwin / Darwin 25.5<br/>Desktop layer: NORTHSTAR Desktop<br/>Runtime state: simulated — no host calls<br/>Next: validate display server, graphics, audio, and package interfaces</p><p><b>crispy@darwin</b> ~ % <i>_</i></p></div>}
             {active === "system" && <div className="system-grid"><div className="system-tile"><span>Kernel family</span><strong>Darwin / XNU</strong><small>Target architecture; not detected from a host</small></div><div className="system-tile"><span>Display session</span><strong>Wayland target</strong><small>Argon / compositor integration pending</small></div><div className="system-tile"><span>Hardware metrics</span><strong>Unavailable</strong><small>This web preview does not query host resources</small></div><div className="system-tile"><span>Build state</span><strong>Design prototype</strong><small>Native port not yet built</small></div></div>}
-            {active === "security" && <div className="notice-list"><div><ShieldCheck/><span><strong>StackAlign integration boundary</strong><small>System protection remains a separate service; no privileged operations are exposed in this desktop prototype.</small></span><b>Planned</b></div><div><HardDrive/><span><strong>Trusted update path</strong><small>Require signed artifacts, pinned trust roots, rollback, and explicit user consent.</small></span><b>Required</b></div><div><FileText/><span><strong>Provenance record</strong><small>Keep upstream PureDarwin attribution and Crispy Eureka project authorship distinct.</small></span><b>Required</b></div></div>}
+            {active === "security" && <div className="notice-list"><div><ShieldCheck/><span><strong>StackAlign integration boundary</strong><small>System protection remains a separate service; no privileged operations are exposed in this desktop prototype.</small></span><b>Planned</b></div><div><HardDrive/><span><strong>Trusted update path</strong><small>Require signed artifacts, pinned trust roots, rollback, and explicit user consent.</small></span><b>Required</b></div><div><FileText/><span><strong>Provenance record</strong><small>Keep upstream PureDarwin attribution and NORTHSTAR Desktop project authorship distinct.</small></span><b>Required</b></div></div>}
             {active === "assistant" && <div className="assistant-card"><div className="assistant-head"><span className="assistant-symbol"><BrainCircuit size={22}/></span><div><strong>5-Senses</strong><small>Local-first assistant surface · connection not configured</small></div><span className="offline-pill">Not connected</span></div><div className="assistant-message">I can be the cognitive workspace for research, creation, and system assistance once a verified local service adapter is connected.</div><form className="assistant-form" onSubmit={(event) => { event.preventDefault(); setQuery(""); }}><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Ask about this desktop concept…" aria-label="Ask 5-Senses"/><button type="submit" disabled={!query.trim()}>Send</button></form><small className="muted-small">Demo surface only. No model request is sent.</small></div>}
             {active === "media" && <div className="feature-grid"><div><AudioLines/><strong>Audio workspace</strong><small>HUSH and codec integrations are candidates, pending platform and API validation.</small></div><div><AppWindow/><strong>Creative applications</strong><small>Native app launch and file associations are not wired in this web prototype.</small></div></div>}
             {active === "games" && <div className="feature-grid"><div><Gamepad2/><strong>Game library</strong><small>Application catalog surface for future native and compatible runtime entries.</small></div><div><Sparkles/><strong>Graphics pipeline</strong><small>Engine and GPU compatibility must be tested on each supported PureDarwin target.</small></div></div>}
           </article>}
 
           <div className="dock" aria-label="Application dock">{[Home, Folder, Terminal, AudioLines, BrainCircuit, Settings, ShieldCheck].map((DockIcon, index) => { const targets: AppId[] = ["overview","applications","development","media","assistant","system","security"]; return <button key={index} className={active === targets[index] ? "dock-active" : ""} onClick={() => setActive(targets[index])} aria-label={navigation.find((item) => item.id === targets[index])?.label}><DockIcon size={20}/></button>; })}</div>
-          <div className="workspace-foot"><span>PureDarwin is the OS foundation · Crispy Eureka is the desktop layer</span><span>Concept build · no native system access</span></div>
+          <div className="workspace-foot"><span>PureDarwin is the OS foundation · NORTHSTAR Desktop is the workspace layer</span><span>Concept build · no native system access</span></div>
         </section>
 
         <aside className={`assistant-rail ${assistantOpen ? "visible" : "collapsed"}`}>
@@ -109,7 +110,7 @@ function Desktop() {
         </aside>
       </div>
 
-      {aboutOpen && <div className="modal-backdrop" role="presentation" onClick={() => setAboutOpen(false)}><section className="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" onClick={(event) => event.stopPropagation()}><button className="modal-close" onClick={() => setAboutOpen(false)} aria-label="Close"><X size={17}/></button><div className="about-logo">C</div><span className="eyebrow">DESKTOP ENVIRONMENT CONCEPT</span><h2 id="about-title">Crispy Eureka</h2><p>Designed above PureDarwin — not a replacement for Darwin or the XNU kernel.</p><div className="about-facts"><span>OS foundation<strong>PureDarwin</strong></span><span>Reported target<strong>Darwin 25.5 / 2026.12</strong></span><span>Desktop layer<strong>Crispy Eureka</strong></span><span>Runtime status<strong>Simulation only</strong></span></div><small>Compatibility, drivers, graphics, audio, packaging, and native application launch remain to be verified.</small></section></div>}
+      {aboutOpen && <div className="modal-backdrop" role="presentation" onClick={() => setAboutOpen(false)}><section className="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" onClick={(event) => event.stopPropagation()}><button className="modal-close" onClick={() => setAboutOpen(false)} aria-label="Close"><X size={17}/></button><div className="about-logo">N</div><span className="eyebrow">DESKTOP ENVIRONMENT CONCEPT</span><h2 id="about-title">NORTHSTAR Desktop</h2><p>Designed above PureDarwin — not a replacement for Darwin or the XNU kernel.</p><div className="about-facts"><span>OS foundation<strong>PureDarwin</strong></span><span>Reported target<strong>Darwin 25.5 / 2026.12</strong></span><span>Desktop layer<strong>NORTHSTAR Desktop</strong></span><span>Runtime status<strong>Simulation only</strong></span></div><small>Compatibility, drivers, graphics, audio, packaging, and native application launch remain to be verified.</small></section></div>}
     </main>
   );
 }
