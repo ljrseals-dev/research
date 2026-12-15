@@ -1,0 +1,345 @@
+[
+  {
+    "name": "StackAlign",
+    "sha": "31e8f5c4b63576dec3c5c0454bfa9fb71f8a8ddf",
+    "date": "2026-12-05T03:41:36Z",
+    "msg": "Merge pull request #104 from ljrseals-dev/test/selfupdate-release-trust",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-Harness",
+    "sha": "b1528a3705a107c1c4b3c4af9eb135338bc1f742",
+    "date": "2026-11-30T21:14:42Z",
+    "msg": "Merge pull request #8 from ljrseals-dev/feat/cli-security-alerts",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-Auto-Update",
+    "sha": "6c71972847ec2766ee270a8a9a5f3dcd3b286d04",
+    "date": "2026-12-05T03:39:44Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-Email",
+    "sha": "49b636e30bc72ba40f688fdf549871503d65ca1a",
+    "date": "2026-12-04T00:12:34Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-FCIM",
+    "sha": "929f924ceeece5366f7c5640360c0049146dbe53",
+    "date": "2026-12-02T00:07:38Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-Baseline-Clean",
+    "sha": "37e71d8257c05e3e832bc36b6edd92435772f38c",
+    "date": "2026-11-22T21:50:03Z",
+    "msg": "@copyrighted Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "StackAlign-Music-Research",
+    "sha": "069b29616ad665461bb1c29ab0d726a5adcf2954",
+    "date": "2026-11-22T22:54:26Z",
+    "msg": "@copyrighted Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "apple-cider",
+    "sha": "c1bf10b5f07320f89e23934d739bff2f25636974",
+    "date": "2026-12-14T06:45:09Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/integration/cortex-evidence-bridge",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Agentic-OS",
+    "sha": "e4d70e10391f0e191b80a0d500a128a5a001e6ad",
+    "date": "2026-12-07T20:25:53Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/docs/local-model-baseline",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Agentic-OS-Gate",
+    "sha": "4f1163c238611e5030069323f48efcc30ef1bb0e",
+    "date": "2026-12-06T08:17:41Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "agentic-os-fork--worker",
+    "sha": "6db8e85ec843e094be39f7ee508ffe799db17f8f",
+    "date": "2026-12-09T04:44:12Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Building-an-Agentic-Operating-System",
+    "sha": "13dd84857a758f97c485718afb291f88a00a1eb7",
+    "date": "2026-12-06T22:21:33Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "5-Senses",
+    "sha": "e2310cffcdaa5bc9556fc694a02c1570f35d12c2",
+    "date": "2026-12-14T07:13:33Z",
+    "msg": "Merge pull request #41 from ljrseals-dev/integration/project-cortex-acceptance-harness",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "5-Senses-LeWM",
+    "sha": "ac9c3653a0dc81a92605c98e0114db2e76a46a8b",
+    "date": "2026-12-14T06:21:00Z",
+    "msg": "Merge pull request #3 from ljrseals-dev/integration/cortex-eyes-event-adapter",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "5-Senses-DualBrain",
+    "sha": "178d06f9f1ccd2be60f3e1331939b6ba27d7dce7",
+    "date": "2026-12-11T17:24:50Z",
+    "msg": "Merge pull request #2 from ljrseals-dev/owner-supremacy/implementation",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "5-Senses--defensive-harness",
+    "sha": "e61d18207350423983d480c4b93b81a47d7b8679",
+    "date": "2026-12-04T21:46:58Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "5-Senses-Video-Analyst",
+    "sha": "93aff1d82456ccf1a2627c69c17346ece3e00bb4",
+    "date": "2026-11-26T05:29:27Z",
+    "msg": "@copyrighted 2026 Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "DualBrain",
+    "sha": "3527b68b92fae29bc81bb370918edd17e1206c9e",
+    "date": "2026-12-11T21:40:45Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "LLM-models",
+    "sha": "ab5a7bb1b0598f7407c0d6a3b671e819ba52be5d",
+    "date": "2026-11-19T01:37:34Z",
+    "msg": "@copyrighted 2026 Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Neural-Compressor-Script",
+    "sha": "65ff426a10086a385f742a96f34ce2f4787e2650",
+    "date": "2026-11-26T02:41:39Z",
+    "msg": "Merge pull request #2 from ljrseals-dev/fix/checkpoint-resume-best-state-2026-11-25",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "expert-lamp",
+    "sha": "abf4c5d9285b11d6a3c844d9fbc91b496736f998",
+    "date": "2026-10-25T17:30:33Z",
+    "msg": "Update README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "pinecone-neural",
+    "sha": "30a2b5bf5b002b2454dc28f8f33ae633e5d9aa1c",
+    "date": "2026-11-20T02:40:01Z",
+    "msg": "Merge pull request #5 from ljrseals-dev/fix/provider-client-lifecycle",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "pinecone",
+    "sha": "3b9ba3091b95ecbd8f7d57efbb844aa9227e2e8d",
+    "date": "2026-11-16T20:51:20Z",
+    "msg": "@copyrighted 2026 Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Five-Nines",
+    "sha": "4c0a3064436e1058954c35b4394154296f670f18",
+    "date": "2026-12-11T15:27:19Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/integration/clang-toolchain",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Cortex.lattice",
+    "sha": "d486c342dbdcbaf3c1e441198a447b90d8b4476d",
+    "date": "2026-12-07T09:15:53Z",
+    "msg": "Update header format in README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "ergo-mini",
+    "sha": "95567cdfe29dd8257eec50713cf237c1eb95bd65",
+    "date": "2026-12-08T23:02:55Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "hush-daw",
+    "sha": "de07446288fb6d36c0ed35690b5fd5e3b89b1991",
+    "date": "2026-11-01T14:43:00Z",
+    "msg": "Sync project files via Zip2Git",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "hush-processor",
+    "sha": "31896f9acd10c67e5aa5a1b6141980f294c7a8b6",
+    "date": "2026-11-17T17:27:31Z",
+    "msg": "Rename 1792013329061.jpg to zip/old_banner/1792013329061.jpg",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "hush-core",
+    "sha": "31bc9a5f9deaa3b6509d4909f12c2e90e9b29bac",
+    "date": "2026-10-25T17:51:56Z",
+    "msg": "Update README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "hush-modules",
+    "sha": "3c316f389188b9c1496866d6bf68bfe54ff2a447",
+    "date": "2026-10-25T17:42:01Z",
+    "msg": "Update README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "HarmoniaCodec",
+    "sha": "e677284ea6b641ca749192dc43798b3d05271292",
+    "date": "2026-12-11T05:24:10Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/feat/phase-coherence-engine",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Crystal-Codec-Newton",
+    "sha": "ae872450c005520d075fe26b93bf66d3e395f57e",
+    "date": "2026-10-25T17:33:23Z",
+    "msg": "Update README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Perception-Audio-Codec",
+    "sha": "10b256de2c4ea05e2e4ec44fc4163a765591a98c",
+    "date": "2026-10-25T17:36:49Z",
+    "msg": "Update README.md",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Mobius-Canceller",
+    "sha": "e1afb5582aaedb8feb4f64bab971195ad8d7b91f",
+    "date": "2026-11-26T02:32:28Z",
+    "msg": "Merge pull request #2 from ljrseals-dev/fix/full-dsp-ci-lockfree",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "blackface-compressor",
+    "sha": "57ffe53c2081e70b69cc52fe0437f129316f0b9e",
+    "date": "2026-11-06T11:22:30Z",
+    "msg": "Sync project files via Zip2Git",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "vocal-unison",
+    "sha": "97544bdb695c60dee9dc1117ce0565ffb49bab86",
+    "date": "2026-11-06T21:35:04Z",
+    "msg": "Add guide on vocal unison and AI integration",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Unrealistic-Engine",
+    "sha": "f998eebfcfbbc1d58fc279d672e3f2507ca4f0c7",
+    "date": "2026-12-15T03:06:47Z",
+    "msg": "build: establish M0 repository map, conventions, and CI (#1)",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "ParallaxForge-V2",
+    "sha": "a34e2498fd0c87ff759a538f658ca08d7a757160",
+    "date": "2026-12-13T14:51:30Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/feat/volumetric-lighting",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "jubilant-guide",
+    "sha": "caa0baaedfcf98ab1df3ab1c9ee39a2cb0436a2a",
+    "date": "2026-12-15T01:40:14Z",
+    "msg": "test: verify Blender GLB import export round trip",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "MCP-native",
+    "sha": "f0c0a2e0641331b1872b6e3c8db9233b38f00eda",
+    "date": "2026-12-12T02:00:34Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/feat/native-svg-authoring",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "svgpp2",
+    "sha": "48660e7f092be58f7b8e9f699f35a92a43ac6e32",
+    "date": "2026-12-12T04:21:36Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr.",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "video-maker",
+    "sha": "f733a2199b8fb9d756093692fd1e3b911a4f0ae2",
+    "date": "2026-12-13T15:21:15Z",
+    "msg": "Merge pull request #24 from ljrseals-dev/verify/independent-volumetric-oracle",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "game-engine-files",
+    "sha": "18858d28ba515d54698c95c0ce079a1b48d6478b",
+    "date": "2026-12-13T23:17:27Z",
+    "msg": "Merge pull request #1 from ljrseals-dev/feat/audio-engine-integration",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "procedural-anim",
+    "sha": "c505f020be7bbcd29d443888901a748419f34be2",
+    "date": "2026-12-12T05:52:52Z",
+    "msg": "@Copyright 2026 Lewis James Seals Jr",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "pentest_agent",
+    "sha": "30cd88f3e9c70cbd05c04bf1a9ac7673b3c73703",
+    "date": "2026-11-24T17:53:26Z",
+    "msg": "Merge pull request #23 from ljrseals-dev/fix/sqlmap-negative-result-20261124",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Bricks-64",
+    "sha": "bab5771a444c6285d8ae2e9bdf30f7844ed02e72",
+    "date": "2026-11-30T21:54:49Z",
+    "msg": "Copyright \u00a9 2026 Lewis James Seals Jr.@copyrighted Lewis Seals Publishing L3C ",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "BRICKS-64-MicroVM",
+    "sha": "904df4ac44fe8d106b5dbd9ceaf02acd034a7a07",
+    "date": "2026-12-09T14:23:17Z",
+    "msg": "Merge pull request #2 from ljrseals-dev/microvm/phase1-control-boundaries",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "Gibbs-bare-metal",
+    "sha": "85f0d79e022be1d541b749d3225494f4d0cdae42",
+    "date": "2026-11-27T05:08:04Z",
+    "msg": "@copyrighted 2026 Lewis Seals Publishing L3C",
+    "author": "Lewis James Seals Jr."
+  },
+  {
+    "name": "CPU",
+    "sha": "959ed703eda71a2f030182f5fb5e3a0496d4d091",
+    "date": "2026-11-25T08:20:08Z",
+    "msg": "Merge pull request #27: encoder helper and shift fixes",
+    "author": "Lewis James Seals Jr."
+  }
+]

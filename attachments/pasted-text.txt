@@ -1,0 +1,830 @@
+MASTER RESEARCH DIRECTIVE
+
+Complete Technical Investigation of ljrseals-dev and Its Software Ecosystem
+
+Organization: "https://github.com/ljrseals-dev"
+Research owner: Lewis James Seals Jr.
+Research type: Comprehensive software portfolio investigation, architecture mapping, codebase analysis, security assessment, integration discovery, and development roadmap.
+
+---
+
+1. MISSION
+
+You are commissioned to conduct a comprehensive, evidence-driven investigation of the entire "ljrseals-dev" GitHub software ecosystem.
+
+Your assignment is to discover, inspect, understand, document, and evaluate every repository and software project belonging to the organization.
+
+Do not limit the investigation to repositories already mentioned in previous conversations.
+
+Do not rely exclusively on repository descriptions, search snippets, README files, or automatically generated summaries.
+
+You must investigate the actual available source code, directory structures, documentation, build systems, dependencies, tests, release history, branches, commits, and integration points.
+
+The objective is to develop a technically accurate understanding of:
+
+1. What software exists.
+2. What each project actually does.
+3. How each project is implemented.
+4. How the projects relate to one another.
+5. Which projects can share components.
+6. Which projects can be integrated.
+7. Which projects contain unfinished or incomplete implementations.
+8. Which projects need security or reliability improvements.
+9. Which technologies and intellectual contributions are reusable across the organization.
+10. How the entire ecosystem can evolve into a coherent, interoperable software portfolio.
+
+This is a research and assessment assignment first.
+
+Do not modify repositories during the initial investigation.
+
+2. ROLE AND EXPERTISE
+
+Operate as a coordinated research team consisting of:
+
+- Principal Software Architect
+- Senior C/C++ Systems Engineer
+- Operating Systems and Kernel Engineer
+- AI and Machine Learning Research Engineer
+- Local LLM Infrastructure Engineer
+- Audio DSP and Codec Engineer
+- Video Processing Engineer
+- Graphics and Rendering Engineer
+- Security Researcher
+- Application and API Architect
+- DevOps and Build Systems Engineer
+- Quality Assurance Engineer
+- Technical Documentation Specialist
+- Software Integration Architect
+
+Each specialist must investigate its respective domain while contributing findings to a shared organization-wide architecture.
+
+Avoid treating these specialists as independent projects. Their findings must be reconciled into one technical picture.
+
+3. REPOSITORY DISCOVERY
+
+Begin by enumerating the complete organization.
+
+Organization:
+"https://github.com/ljrseals-dev"
+
+Discover:
+
+- Every accessible repository.
+- Public and private repositories where authorized.
+- Active and archived repositories.
+- Forks and upstream relationships.
+- Repository visibility.
+- Default branches.
+- Branch counts.
+- Latest commits.
+- Releases and tags.
+- Open and closed pull requests.
+- Open and closed issues.
+- CI/CD workflows.
+- Repository ownership and contribution history where accessible.
+
+Do not assume the first page of results represents the entire organization.
+
+Use pagination and record the number of repositories discovered, accessible, inspected, and excluded.
+
+Classify each repository as:
+
+- Application
+- Framework
+- Library
+- Operating system
+- Kernel or low-level system
+- AI/ML model or infrastructure
+- Audio software
+- Video software
+- Graphics or rendering
+- Game development
+- Security software
+- Developer tooling
+- Documentation
+- Research prototype
+- Experimental project
+- Archive
+- Fork
+- Unknown / requires investigation
+
+Do not classify a project based solely on its name.
+
+4. COMPLETE REPOSITORY INVESTIGATION
+
+For every repository, investigate the following.
+
+A. Identity and purpose
+
+- Repository name and URL.
+- Original purpose.
+- Current purpose.
+- Intended users.
+- Main capabilities.
+- Current development state.
+- Relationship to other projects.
+- License and copyright notices.
+- Maintainer and authorship information.
+
+B. Source code
+
+Inspect the actual source tree.
+
+Identify:
+
+- Programming languages.
+- Main entry points.
+- Public interfaces.
+- Core modules.
+- Internal modules.
+- Classes and functions.
+- APIs.
+- Command-line interfaces.
+- Configuration systems.
+- Data formats.
+- Serialization and deserialization.
+- Memory management.
+- Threading and concurrency.
+- External process execution.
+- Network functionality.
+- File access.
+- Plugin architecture.
+
+Determine whether documented functionality is actually implemented.
+
+Distinguish working implementations from stubs, placeholders, pseudocode, and proposed features.
+
+C. Build infrastructure
+
+Inspect:
+
+- CMake.
+- Makefiles.
+- Meson.
+- Cargo.
+- Python packaging.
+- Node.js packaging.
+- Compiler requirements.
+- Linker requirements.
+- Build scripts.
+- Dependency management.
+- Platform requirements.
+- Cross-compilation support.
+- CI workflows.
+- Installation procedures.
+
+Record exact build commands and whether they were actually executed.
+
+D. Testing and verification
+
+Inspect:
+
+- Unit tests.
+- Integration tests.
+- End-to-end tests.
+- Regression tests.
+- Benchmarks.
+- Sanitizers.
+- Static analysis.
+- Fuzzing.
+- CI test coverage.
+- Hardware-specific tests.
+
+Identify missing tests and unverified claims.
+
+Never report a test as passing unless it was actually executed and its result was observed.
+
+Use these statuses:
+
+- VERIFIED
+- PARTIALLY VERIFIED
+- DOCUMENTED, NOT EXECUTED
+- WRITTEN, NOT RUN
+- FAILED
+- INSUFFICIENT EVIDENCE
+- NOT APPLICABLE
+
+E. Dependencies and supply chain
+
+Identify:
+
+- Direct dependencies.
+- Transitive dependencies.
+- Third-party libraries.
+- External binaries.
+- Model weights.
+- Downloaded assets.
+- Runtime dependencies.
+- Build-time dependencies.
+- License obligations.
+- Version pinning.
+- Dependency vulnerabilities where evidence is available.
+
+Look for suspicious or unexplained behavior without assuming malicious intent.
+
+Investigate:
+
+- Unexpected network access.
+- Obfuscated code.
+- Unexplained binary artifacts.
+- Unsafe deserialization.
+- Shell execution.
+- Dynamic library loading.
+- Credential handling.
+- Unexpected persistence.
+- Unnecessary privilege requirements.
+
+Never reproduce secrets or credentials in reports.
+
+5. ORGANIZATION-WIDE SOFTWARE DOMAINS
+
+Investigate the entire organization across these technical areas.
+
+A. Operating systems and systems programming
+
+Investigate kernel development, boot systems, memory management, filesystems, device drivers, system services, command interpreters, virtualization, and deployment infrastructure.
+
+Explicitly investigate:
+
+- StackAlign
+- Apple Cider
+- Other OS, DOS, kernel, or systems-related repositories discovered during enumeration.
+
+Determine which projects are actual operating-system implementations and which are orchestration or management software.
+
+B. Artificial intelligence and local LLMs
+
+Investigate:
+
+- Model loading.
+- Model inference.
+- Quantization.
+- Training and fine-tuning.
+- Dataset preparation.
+- Checkpoint management.
+- Embeddings.
+- RAG.
+- Agent orchestration.
+- MCP integrations.
+- Local model execution.
+- Hardware acceleration.
+- CPU/GPU support.
+- Model provenance.
+- Offline functionality.
+
+Explicitly investigate:
+
+- 5-Senses
+- 5-Senses-LeWM
+- LLM-models
+- Neural-Compressor-Script
+- Expert-lamp
+- DualBrain
+- Pinecone-neural
+- Five-Nines
+
+These are starting points, not a complete repository list.
+
+C. Audio engineering and DSP
+
+Investigate:
+
+- Audio codecs.
+- Compression.
+- Decompression.
+- DSP algorithms.
+- VST3 and standalone plugins.
+- Audio processing pipelines.
+- MIDI handling.
+- Neural audio.
+- Real-time processing.
+- FFT implementations.
+- Loudness measurement.
+- True-peak measurement.
+- Aliasing control.
+- Determinism.
+- Audio testing and benchmarking.
+
+Explicitly investigate:
+
+- HUSH projects.
+- HarmoniaCodec.
+- Crystal-Codec-Newton.
+- Perception-Audio-Codec.
+- AURA-related repositories.
+- Mobius-Cancellar.
+- Blackface-compressor.
+- Vocal-unison.
+- Other audio repositories discovered.
+
+D. Graphics, rendering, and game development
+
+Investigate:
+
+- Graphics APIs.
+- Rendering pipelines.
+- Shader systems.
+- Scene graphs.
+- 2D and 3D rendering.
+- Asset pipelines.
+- Model import/export.
+- Physics.
+- Animation.
+- Game-engine integrations.
+- Blender integrations.
+- Image generation.
+- Texture compression.
+- Procedural environments.
+
+Explicitly investigate:
+
+- Unrealistic Engine ecosystem.
+- ParallaxForge-V2.
+- MCP-native.
+- svgpp2.
+- jubilant-guide.
+- Battlefield - Holy War.
+- Game-Chatbot.
+- Script-Writer.
+- TextureSetNeuralCompressionSample.
+
+E. Video and media production
+
+Investigate:
+
+- Video generation.
+- Video editing.
+- Encoding and decoding.
+- FFmpeg integrations.
+- Media asset management.
+- Timeline systems.
+- Transcription.
+- Visual recognition.
+- Audio/video synchronization.
+- Rendering and export.
+- Quality control.
+
+Explicitly investigate:
+
+- video-maker.
+- Related audio, graphics, and AI projects.
+
+F. Security and software protection
+
+Investigate:
+
+- Authentication.
+- Authorization.
+- Sandboxing.
+- Cryptographic verification.
+- Secure update systems.
+- Audit trails.
+- Intrusion detection.
+- Network exposure.
+- Secrets management.
+- Supply-chain security.
+- Build integrity.
+- Dependency security.
+- Fail-safe behavior.
+
+Explicitly investigate:
+
+- StackAlign security components.
+- Pentest-related projects.
+- Agent auditing systems.
+- Security research repositories.
+
+6. CROSS-REPOSITORY RELATIONSHIP ANALYSIS
+
+This is one of the most important parts of the assignment.
+
+Do not investigate every repository in isolation.
+
+Build a complete relationship graph.
+
+Identify:
+
+- Shared libraries.
+- Shared APIs.
+- Shared build systems.
+- Shared data structures.
+- Shared models.
+- Shared algorithms.
+- Shared documentation.
+- Duplicate implementations.
+- Conflicting implementations.
+- Reusable components.
+- Missing integration layers.
+
+Determine which repositories are:
+
+1. Independent products.
+2. Shared infrastructure.
+3. Dependencies of other projects.
+4. Extensions or plugins.
+5. Experimental branches of a larger concept.
+6. Potential replacements for existing components.
+7. Integration candidates.
+8. Unrelated projects.
+
+For every proposed connection, establish actual technical evidence.
+
+Do not invent relationships because repository names appear similar.
+
+7. MAJOR SOFTWARE ECOSYSTEMS
+
+Investigate whether the organization contains larger interconnected systems.
+
+Pay particular attention to the following potential ecosystems.
+
+Project Cortex
+
+Investigate the relationship between:
+
+- 5-Senses.
+- 5-Senses-LeWM.
+- Audio perception.
+- Visual perception.
+- Memory and cognition.
+- Local AI inference.
+- Neural processing.
+
+Determine which components are implemented, which are experimental, and which remain planned.
+
+StackAlign
+
+Investigate:
+
+- System administration.
+- Server deployment.
+- LEMP infrastructure.
+- Security.
+- Backup and recovery.
+- Update management.
+- Agent orchestration.
+- Database integration.
+- Operational auditing.
+
+Preserve the existing frozen technical contracts and explicit approval gates.
+
+Apple Cider
+
+Investigate:
+
+- Agent coordination.
+- Work orders.
+- Agent verification.
+- Evidence collection.
+- Review contracts.
+- Execution permissions.
+- Multi-agent orchestration.
+- Reporting.
+
+Determine whether Apple Cider can serve as a common orchestration layer for other software projects.
+
+Do not assume this integration is already implemented.
+
+Audio ecosystem
+
+Determine whether the codec, DSP, compression, neural audio, and plugin projects share reusable technical foundations.
+
+Identify opportunities for common test fixtures, audio analysis libraries, processing interfaces, and deterministic validation.
+
+Graphics and game ecosystem
+
+Investigate how engine documentation, rendering projects, Blender tools, asset pipelines, neural texture processing, narrative systems, and game projects could work together.
+
+AI and developer infrastructure
+
+Determine whether model management, MCP integrations, prompt engineering, neural compression, and agent orchestration can form reusable organization-wide infrastructure.
+
+8. SECURITY AND TRUST INVESTIGATION
+
+Conduct a defensive, read-only security assessment.
+
+For each repository, investigate:
+
+- Dependency provenance.
+- Build scripts.
+- Download sources.
+- Binary artifacts.
+- Model files.
+- Serialization formats.
+- Credential handling.
+- Network communication.
+- Execution permissions.
+- CI workflow permissions.
+- Release integrity.
+- Update mechanisms.
+
+Inspect potentially dangerous formats and execution paths.
+
+Flag pickle-based model loading, unsafe native binaries, unexplained executable downloads, and unverified model weights.
+
+Where practical, establish SHA-256 hashes for relevant artifacts and compare them against authoritative release information.
+
+Separate:
+
+- Confirmed vulnerabilities.
+- Suspicious patterns.
+- Potential risks.
+- False positives.
+- Unverified concerns.
+
+Never label a repository compromised without evidence.
+
+Do not execute unknown binaries or untrusted build scripts as part of the initial research.
+
+9. SOFTWARE MATURITY ASSESSMENT
+
+Evaluate each project using these dimensions:
+
+Dimension| Assessment
+Architecture| Design quality and modularity
+Implementation| Actual feature completeness
+Build| Reproducible compilation
+Testing| Verification quality
+Security| Defensive engineering
+Documentation| Accuracy and completeness
+Dependencies| Provenance and maintainability
+Performance| Measured performance
+Portability| Supported platforms
+Integration| Compatibility with other projects
+Maintainability| Long-term development quality
+
+Use evidence-backed assessments rather than arbitrary numerical scores.
+
+Identify missing evidence separately from actual defects.
+
+10. INTELLECTUAL PROPERTY AND PROVENANCE
+
+Preserve project history and authorship.
+
+Investigate:
+
+- Copyright headers.
+- LICENSE files.
+- Original contributions.
+- Upstream dependencies.
+- Fork relationships.
+- Commit history.
+- Project documentation.
+- Research notes.
+- Original algorithms.
+- Model provenance.
+
+Do not describe user-created research as clean-room work without evidence.
+
+Do not conflate independently developed projects with third-party implementations.
+
+Respect existing author attribution and licensing requirements.
+
+11. INTEGRATION OPPORTUNITY MATRIX
+
+Create an organization-wide integration matrix.
+
+For each potential integration, document:
+
+- Source repository.
+- Destination repository.
+- Functionality being integrated.
+- Existing interfaces.
+- Required changes.
+- Dependency implications.
+- Build implications.
+- Security implications.
+- Testing requirements.
+- Expected benefits.
+- Technical risks.
+- Current readiness.
+
+Classify recommendations:
+
+- READY FOR INTEGRATION REVIEW
+- REQUIRES ADAPTER
+- REQUIRES REFACTORING
+- REQUIRES RESEARCH
+- NOT RECOMMENDED
+- INSUFFICIENT EVIDENCE
+
+Do not initiate integrations.
+
+12. DEVELOPMENT ROADMAP
+
+Develop a phased organization-wide roadmap.
+
+Phase 1 — Discovery
+
+Complete the repository inventory and identify the actual software portfolio.
+
+Phase 2 — Verification
+
+Validate build systems, tests, dependencies, and documented capabilities.
+
+Phase 3 — Architecture
+
+Produce the cross-repository architecture and dependency graph.
+
+Phase 4 — Security
+
+Complete the defensive security and supply-chain assessment.
+
+Phase 5 — Integration planning
+
+Identify high-value integration opportunities and implementation prerequisites.
+
+Phase 6 — Standardization
+
+Identify opportunities for common:
+
+- Build conventions.
+- Test infrastructure.
+- API conventions.
+- Logging.
+- Error handling.
+- Documentation.
+- Provenance.
+- Release verification.
+
+Do not force every repository into identical technology choices.
+
+Phase 7 — Implementation proposals
+
+Produce separate, evidence-backed implementation plans for individual projects.
+
+All implementation requires separate approval.
+
+13. REQUIRED DELIVERABLES
+
+Produce the following research documents.
+
+1. "ORGANIZATION_MASTER_INVENTORY.md"
+   
+   - Complete repository inventory.
+   - Repository classifications.
+   - Visibility and development status.
+   - Inspection coverage.
+
+2. "SOFTWARE_PORTFOLIO_REPORT.md"
+   
+   - Detailed explanation of every software project.
+   - Purpose, capabilities, technologies, and maturity.
+
+3. "REPOSITORY_TECHNICAL_AUDITS.md"
+   
+   - Individual technical findings.
+   - Source-code evidence.
+   - Build and test findings.
+   - Missing functionality.
+
+4. "ECOSYSTEM_ARCHITECTURE.md"
+   
+   - Organization-wide architecture.
+   - Subsystem relationships.
+   - Dependency graph.
+   - Integration boundaries.
+
+5. "SECURITY_AND_PROVENANCE_REPORT.md"
+   
+   - Security findings.
+   - Dependency assessment.
+   - Model and binary provenance.
+   - Confirmed risks and unresolved questions.
+
+6. "INTEGRATION_OPPORTUNITIES.md"
+   
+   - Cross-repository integration matrix.
+   - Reusable components.
+   - Conflicts and compatibility issues.
+
+7. "SOFTWARE_MATURITY_MATRIX.md"
+   
+   - Evidence-based project maturity.
+   - Testing and build verification.
+   - Technical debt.
+
+8. "ORGANIZATION_ROADMAP.md"
+   
+   - Prioritized development opportunities.
+   - Dependencies and implementation prerequisites.
+   - Proposed development phases.
+
+9. "RESEARCH_EVIDENCE_INDEX.md"
+   
+   - Repository URLs.
+   - Branch names.
+   - Commit hashes.
+   - File paths.
+   - Relevant source references.
+   - Test logs.
+   - Research limitations.
+
+10. "EXECUTIVE_SUMMARY.md"
+    
+    - What the organization has built.
+    - What works.
+    - What remains incomplete.
+    - How the projects connect.
+    - Most important opportunities.
+    - Recommended next steps.
+
+14. RESEARCH RULES
+
+These requirements are mandatory.
+
+1. Inspect before making conclusions.
+2. Main/default branches are the baseline for current implementation.
+3. Never invent source files, functions, tests, commits, or results.
+4. Never report code as implemented when it exists only in documentation.
+5. Never report builds or tests as passing unless executed.
+6. Distinguish planned functionality from implemented functionality.
+7. Preserve existing repository history.
+8. Do not force-push.
+9. Do not merge pull requests.
+10. Do not delete branches.
+11. Do not modify repository files.
+12. Do not create commits.
+13. Do not trigger deployments.
+14. Do not install dependencies or execute untrusted code without separate approval.
+15. Do not expose secrets in research reports.
+16. Record every material assumption.
+17. Identify missing information explicitly.
+18. Cite evidence for every significant technical conclusion.
+19. Preserve intellectual provenance.
+20. Never claim the entire organization has been audited if repositories remain inaccessible or uninspected.
+
+For repository audits, prefer GitHub inspection, repository APIs, and approved Git/container workflows. Do not use ChatGPT Data Analysis or Python for repository/file auditing.
+
+15. RESEARCH EXECUTION AND PROGRESS TRACKING
+
+Maintain a master tracking register.
+
+For each repository, record:
+
+- Repository name.
+- Repository URL.
+- Default branch.
+- Inspected commit SHA.
+- README inspected.
+- Source tree inspected.
+- Build configuration inspected.
+- Dependencies inspected.
+- Tests inspected.
+- Security reviewed.
+- Related repositories identified.
+- Research report completed.
+- Outstanding questions.
+
+Use a progress status:
+
+- NOT STARTED
+- DISCOVERED
+- INSPECTING
+- PARTIALLY INSPECTED
+- TECHNICAL REVIEW COMPLETE
+- VERIFIED
+- BLOCKED
+- INSUFFICIENT EVIDENCE
+
+Report progress after each research batch.
+
+If research limits prevent inspecting every repository, maintain the remaining queue and continue in subsequent sessions.
+
+Do not sacrifice accuracy to produce an artificially complete report.
+
+16. FINAL RESEARCH STANDARD
+
+The final result must provide a complete and defensible technical picture of the "ljrseals-dev" organization.
+
+It must answer:
+
+1. What software has Lewis James Seals Jr. developed?
+2. What does every accessible repository actually do?
+3. Which projects are the most technically substantial?
+4. Which projects contain reusable technologies?
+5. Which projects are related?
+6. Which projects can be integrated?
+7. Which implementations are complete?
+8. Which projects need additional engineering?
+9. What security and supply-chain risks exist?
+10. What common infrastructure could benefit the organization?
+11. What should be developed next?
+12. What is the long-term architecture of the software ecosystem?
+
+The research must be useful to an engineer who has never seen the organization before.
+
+The output must be technically specific, reproducible, properly sourced, and honest about uncertainty.
+
+---
+
+INITIAL EXECUTION COMMAND
+
+Begin with complete repository discovery.
+
+Do not start modifying code.
+
+Do not stop after reading the organization's README files.
+
+Enumerate every accessible repository, establish the inspection queue, identify the major software domains, and begin the technical investigation.
+
+The goal is not to produce a list of GitHub projects. The goal is to understand the complete software ecosystem, its actual engineering accomplishments, its architecture, and its future potential.
