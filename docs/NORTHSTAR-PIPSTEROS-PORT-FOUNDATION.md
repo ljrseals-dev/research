@@ -112,12 +112,24 @@ PUREDARWIN_IMAGE=/tmp/puredarwin-arm64-test.img nix run .#arm64-virt
 
 The exact artifact path and image-copy procedure must be taken from the pinned PureDarwin release instructions. Do not assume the example temporary paths exist. The arm64-virt release target is shell-only unless a separately built desktop image is produced.
 
-## 7. Verification record
+## 7. NORTHSTAR shell milestone — Control Center preview
+
+Implemented in the browser prototype on `northstar/pipsteros-port-foundation`:
+
+- Visible shell identity is now NORTHSTAR Desktop; PureDarwin remains identified as the OS foundation.
+- The top-left brand control opens a NORTHSTAR Control Center with a target-status panel.
+- Pause/resume changes only local preview state and is not represented as an OS or service pause.
+- Shutdown and restart are visible but disabled until a verified native session adapter exists.
+- No host telemetry, privileged call, disk operation, or power operation is invoked.
+
+This is a browser interaction milestone only. It does not implement Argon compositor configuration, native window decorations, native session control, or a bootable PureDarwin image.
+
+## 8. Verification record
 
 | Check | Status |
 |---|---|
 | Existing browser desktop prototype source | VERIFIED PRESENT at base commit |
-| NORTHSTAR native Darwin adapter | NOT IMPLEMENTED |
+| NORTHSTAR browser Control Center preview | WRITTEN NOT RUN |\n| NORTHSTAR native Darwin adapter | NOT IMPLEMENTED |
 | pipsterOS source and exact license | INSUFFICIENT EVIDENCE |
 | PureDarwin image build from this repository | NOT APPLICABLE |
 | PureDarwin x86_64 QEMU boot | NOT RUN in this work |
@@ -127,13 +139,13 @@ The exact artifact path and image-copy procedure must be taken from the pinned P
 | App catalog/package lifecycle | NOT IMPLEMENTED |
 | Browser build, lint, and tests | NOT RUN in this work |
 
-## 8. Required inputs before feature reuse
+## 9. Required inputs before feature reuse
 
 - Exact pipsterOS source repository URL and pinned commit.
 - Permission/ownership confirmation for any non-upstream branding or mascot.
 - Pinned PureDarwin source revision and build instructions for the intended local checkout.
 - Confirmation of which native session/compositor APIs are exposed by that revision.
 
-## 9. Rollback
+## 10. Rollback
 
 This milestone is isolated on `northstar/pipsteros-port-foundation`. Revert its single documentation commit or close its pull request; do not rewrite history, force-push, delete branches, or alter `main`. No PureDarwin image, disk, bootloader, or host system is modified by this documentation milestone.
