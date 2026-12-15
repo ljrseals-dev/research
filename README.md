@@ -8,6 +8,14 @@
 
 ---
 
+## PureDarwin × Crispy Eureka desktop prototype
+
+This repository also contains an interactive desktop-shell concept that places **Crispy Eureka above PureDarwin**: PureDarwin remains the OS foundation; Crispy Eureka supplies the desktop/workspace experience. The prototype includes navigation, application surfaces, system/security status views, and a 5-Senses panel with explicit disconnected/simulation states.
+
+- Integration architecture and validation gates: [docs/PUREDARWIN-CRISPY-EUREKA-INTEGRATION.md](docs/PUREDARWIN-CRISPY-EUREKA-INTEGRATION.md)
+- Desktop implementation: [src/routes/index.tsx](src/routes/index.tsx)
+- Native Darwin services, drivers, boot integration, StackAlign and 5-Senses adapters are **not implemented**. The browser prototype does not query or control the host OS.
+
 ## 1. Mission
 
 This project documents, investigates, and evaluates the software ecosystem maintained under the \`ljrseals-dev\` GitHub account.
