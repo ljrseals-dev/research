@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import {
-  Activity, AppWindow, AudioLines, Blocks, BrainCircuit, ChevronDown, Command,
-  Cpu, FileText, Folder, Gamepad2, HardDrive, Home, Monitor, Search, Settings,
+  Activity, AppWindow, AudioLines, Blocks, BrainCircuit, ChevronDown,
+  Cpu, FileText, Gamepad2, HardDrive, Home, Monitor, Settings,
   ShieldCheck, Sparkles, Terminal, X,
 } from "lucide-react";
 
@@ -23,12 +23,10 @@ const navigation: { id: AppId; label: string; icon: typeof Home; description: st
 function Desktop() {
   const [active, setActive] = useState<AppId>("overview");
   const [assistantOpen, setAssistantOpen] = useState(true);
-  const [search, setSearch] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [query, setQuery] = useState("");
   const current = navigation.find((item) => item.id === active) ?? navigation[0];
-  const filtered = useMemo(() => navigation.filter((item) => item.label.toLowerCase().includes(search.toLowerCase())), [search]);
   const Icon = current.icon;
 
   return (
